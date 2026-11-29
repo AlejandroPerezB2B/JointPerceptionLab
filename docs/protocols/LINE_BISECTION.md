@@ -104,8 +104,37 @@ After a valid response:
 
 ---
 
+# The behavioural output
+
+.CSV files containing 18 columns.
+
+| Variable | Description |
+|---|---|
+| `session_id` | Recording session identifier |
+| `participant_id` | Participant identifier |
+| `condition` | Experimental condition |
+| `network_role` | Host or client |
+| `session_label` | Session label |
+| `phase` | Practice or main experiment |
+| `trial` | Trial number within each phase |
+| `target_position` | Correct position |
+| `response_integer` | Participant's estimated position |
+| `signed_error` | Response minus target position |
+| `absolute_error` | Absolute magnitude of the error |
+| `response_rt_s` | Participant's response time in seconds |
+| `stimulus_flip_s` | Local stimulus presentation timestamp |
+| `response_enter_s` | Local response submission timestamp |
+| `peer_response_integer` | Other participant's response |
+| `peer_rt_s` | Other participant's response time in seconds |
+| `iti_s` | Intertrial interval in seconds |
+| `timestamp_utc` | Recorded UTC timestamp |
+
 Participants:
 - perform the same task,
 - share the same temporal structure,
 - but remain perceptually and behaviorally independent regarding their responses.
+
+We can distinguish the participants using their network roles:
+- Participant I: host. (Seating to the right)
+- Participant K: client. (Seating to the left)
 
