@@ -2,9 +2,12 @@
 
 This implementation asks participants to estimate the numerical location of a marker on a horizontal number line. It should not be described as the validated historical line-bisection task until the original protocol has been reconciled.
 
-<p align="left">
-  <img src="docs/images/bisection line target positions.jpg" width="500"
-       alt="bisection line target positions.jpg">
+<p align="center">
+  <img src="docs/images/bisection_line_target_positions.svg" width="80%">
+</p>
+
+<p align="center">
+  <em>Figure 1. Schematic representation of the line bisection task.</em>
 </p>
 
 
