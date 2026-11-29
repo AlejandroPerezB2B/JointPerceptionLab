@@ -4,7 +4,7 @@ This implementation asks participants to estimate the numerical location of a ma
 
 <p align="left">
   <img src="docs/images/bisection line target positions.jpg" width="500"
-       alt="Bisection Line Task. Target positions.svg">
+       alt="bisection line target positions.jpg">
 </p>
 
 
