@@ -2,16 +2,6 @@
 
 This implementation asks participants to estimate the numerical location of a marker on a horizontal number line. It should not be described as the validated historical line-bisection task until the original protocol has been reconciled.
 
-<p align="center">
-  <img src="./docs/images/bisection_line_target_positions.svg" width="80%">
-</p>
-
-<p align="center">
-  <em>Figure 1. Schematic representation of the line bisection task.</em>
-</p>
-
-![Line bisection task](docs/images/bisection_line_target_positions.svg)
-
 ![Line bisection task](bisection_line_target_positions.svg)
 
 **Stimulus:** black background, white horizontal line labelled −1000 and +1000; white vertical marker at a target from −900 to +900 in steps of 25 (73 levels). Line length is 1000 px on sufficiently wide displays, adjusted on narrower screens. Marker is positioned by a linear mapping from the numerical range to horizontal screen coordinates.
