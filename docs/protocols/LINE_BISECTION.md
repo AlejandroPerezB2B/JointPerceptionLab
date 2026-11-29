@@ -3,7 +3,7 @@
 This implementation asks participants to estimate the numerical location of a marker on a horizontal number line. It should not be described as the validated historical line-bisection task until the original protocol has been reconciled.
 
 <p align="center">
-  <img src="./images/bisection_line_target_positions.svg" width="80%">
+  <img src="./docs/images/bisection_line_target_positions.svg" width="80%">
 </p>
 
 <p align="center">
